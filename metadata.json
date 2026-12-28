@@ -1,0 +1,6 @@
+{
+  "name": "CampusLedger — Attendance Monitoring System",
+  "description": "Formal departmental Attendance Monitoring System with 2026-series student, president, instructor, and admin accounts, QR code detection, instructor submission ledger, categorized academic book library, and admin credential directory for IT213 PIT.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}

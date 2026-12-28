@@ -1,0 +1,1181 @@
+{
+  "users": [
+    {
+      "id": "20260000",
+      "password": "Admin@2026",
+      "fullName": "Dr. Arturo B. Soriano",
+      "role": "admin",
+      "program": "IT Department Office",
+      "yearSection": "Administration",
+      "email": "admin.it@campusledger.edu",
+      "department": "Department of Information Technology",
+      "qrToken": "CL26-0000-1754",
+      "createdAt": "2026-08-01T08:00:00Z",
+      "borrowedBookIds": [],
+      "bookmarkedBookIds": [
+        "bk-pt-1",
+        "bk-rs-1"
+      ]
+    },
+    {
+      "id": "20260001",
+      "password": "Pres@2026",
+      "fullName": "Elena M. Navarro",
+      "role": "president",
+      "program": "BS Information Technology",
+      "yearSection": "BSIT 2-A (President)",
+      "email": "20260001@campusledger.edu",
+      "department": "Department of Information Technology",
+      "qrToken": "CL26-0001-1128",
+      "createdAt": "2026-08-10T08:30:00Z",
+      "borrowedBookIds": [
+        "bk-pt-2"
+      ],
+      "bookmarkedBookIds": [
+        "bk-pt-1",
+        "bk-ns-1"
+      ]
+    },
+    {
+      "id": "20269001",
+      "password": "Prof@2026",
+      "fullName": "Prof. Ricardo D. Santos",
+      "role": "instructor",
+      "program": "Faculty — Platform Tech",
+      "yearSection": "IT213 / IT215",
+      "email": "r.santos@campusledger.edu",
+      "department": "Department of Information Technology",
+      "qrToken": "CL26-9001-1165",
+      "createdAt": "2026-08-02T09:00:00Z",
+      "borrowedBookIds": [],
+      "bookmarkedBookIds": [
+        "bk-pt-1",
+        "bk-pt-3",
+        "bk-we-2"
+      ]
+    },
+    {
+      "id": "20269002",
+      "password": "Inst@2026",
+      "fullName": "Prof. Clarissa V. Mendoza",
+      "role": "instructor",
+      "program": "Faculty — Data & Networks",
+      "yearSection": "IT214 / IT216",
+      "email": "c.mendoza@campusledger.edu",
+      "department": "Department of Information Technology",
+      "qrToken": "CL26-9002-1202",
+      "createdAt": "2026-08-02T09:15:00Z",
+      "borrowedBookIds": [],
+      "bookmarkedBookIds": [
+        "bk-db-1",
+        "bk-ns-2"
+      ]
+    },
+    {
+      "id": "20261234",
+      "password": "Stud@2026",
+      "fullName": "Juan Carlos Reyes",
+      "role": "student",
+      "program": "BS Information Technology",
+      "yearSection": "BSIT 2-A",
+      "email": "20261234@campusledger.edu",
+      "department": "Department of Information Technology",
+      "qrToken": "CL26-1234-1754",
+      "createdAt": "2026-08-12T08:00:00Z",
+      "borrowedBookIds": [
+        "bk-pt-1"
+      ],
+      "bookmarkedBookIds": [
+        "bk-pt-1",
+        "bk-we-1"
+      ]
+    },
+    {
+      "id": "20261001",
+      "password": "Mara@2026",
+      "fullName": "Mara Isabel Villanueva",
+      "role": "student",
+      "program": "BS Information Technology",
+      "yearSection": "BSIT 2-A",
+      "email": "20261001@campusledger.edu",
+      "department": "Department of Information Technology",
+      "qrToken": "CL26-1001-2132",
+      "createdAt": "2026-08-12T08:05:00Z",
+      "borrowedBookIds": [
+        "bk-db-1"
+      ],
+      "bookmarkedBookIds": [
+        "bk-db-2"
+      ]
+    },
+    {
+      "id": "20261002",
+      "password": "Kenj@2026",
+      "fullName": "Kenji Rafael Torres",
+      "role": "student",
+      "program": "BS Information Technology",
+      "yearSection": "BSIT 2-A",
+      "email": "20261002@campusledger.edu",
+      "department": "Department of Information Technology",
+      "qrToken": "CL26-1002-2169",
+      "createdAt": "2026-08-12T08:10:00Z",
+      "borrowedBookIds": [],
+      "bookmarkedBookIds": [
+        "bk-cs-1"
+      ]
+    },
+    {
+      "id": "20261003",
+      "password": "Sofi@2026",
+      "fullName": "Sofia Camille Bautista",
+      "role": "student",
+      "program": "BS Information Technology",
+      "yearSection": "BSIT 2-A",
+      "email": "20261003@campusledger.edu",
+      "department": "Department of Information Technology",
+      "qrToken": "CL26-1003-2206",
+      "createdAt": "2026-08-12T08:15:00Z",
+      "borrowedBookIds": [
+        "bk-ns-1"
+      ],
+      "bookmarkedBookIds": [
+        "bk-ns-1",
+        "bk-ns-3"
+      ]
+    },
+    {
+      "id": "20261004",
+      "password": "Mark@2026",
+      "fullName": "Mark Anthony Dela Cruz",
+      "role": "student",
+      "program": "BS Information Technology",
+      "yearSection": "BSIT 2-A",
+      "email": "20261004@campusledger.edu",
+      "department": "Department of Information Technology",
+      "qrToken": "CL26-1004-2243",
+      "createdAt": "2026-08-12T08:20:00Z",
+      "borrowedBookIds": [],
+      "bookmarkedBookIds": [
+        "bk-pt-2"
+      ]
+    },
+    {
+      "id": "20261005",
+      "password": "Alys@2026",
+      "fullName": "Alyssa Nicole Mercado",
+      "role": "student",
+      "program": "BS Information Technology",
+      "yearSection": "BSIT 2-B",
+      "email": "20261005@campusledger.edu",
+      "department": "Department of Information Technology",
+      "qrToken": "CL26-1005-2280",
+      "createdAt": "2026-08-12T08:25:00Z",
+      "borrowedBookIds": [
+        "bk-we-1"
+      ],
+      "bookmarkedBookIds": [
+        "bk-rs-2"
+      ]
+    },
+    {
+      "id": "20261006",
+      "password": "Dani@2026",
+      "fullName": "Daniel Gabriel Lim",
+      "role": "student",
+      "program": "BS Information Technology",
+      "yearSection": "BSIT 2-B",
+      "email": "20261006@campusledger.edu",
+      "department": "Department of Information Technology",
+      "qrToken": "CL26-1006-2317",
+      "createdAt": "2026-08-12T08:30:00Z",
+      "borrowedBookIds": [],
+      "bookmarkedBookIds": [
+        "bk-cs-2"
+      ]
+    },
+    {
+      "id": "20261007",
+      "password": "Kyla@2026",
+      "fullName": "Kyla Marie Aquino",
+      "role": "student",
+      "program": "BS Information Technology",
+      "yearSection": "BSIT 2-B",
+      "email": "20261007@campusledger.edu",
+      "department": "Department of Information Technology",
+      "qrToken": "CL26-1007-2354",
+      "createdAt": "2026-08-12T08:35:00Z",
+      "borrowedBookIds": [],
+      "bookmarkedBookIds": [
+        "bk-db-1"
+      ]
+    },
+    {
+      "id": "20261008",
+      "password": "Luis@2026",
+      "fullName": "Luis Miguel Pascual",
+      "role": "student",
+      "program": "BS Information Technology",
+      "yearSection": "BSIT 2-B",
+      "email": "20261008@campusledger.edu",
+      "department": "Department of Information Technology",
+      "qrToken": "CL26-1008-2391",
+      "createdAt": "2026-08-12T08:40:00Z",
+      "borrowedBookIds": [],
+      "bookmarkedBookIds": []
+    },
+    {
+      "id": "20261009",
+      "password": "Patr@2026",
+      "fullName": "Patricia Anne Castro",
+      "role": "student",
+      "program": "BS Information Technology",
+      "yearSection": "BSIT 2-A",
+      "email": "20261009@campusledger.edu",
+      "department": "Department of Information Technology",
+      "qrToken": "CL26-1009-2428",
+      "createdAt": "2026-08-12T08:45:00Z",
+      "borrowedBookIds": [],
+      "bookmarkedBookIds": [
+        "bk-rs-1"
+      ]
+    }
+  ],
+  "courses": [
+    {
+      "id": "crs-it213",
+      "code": "IT213",
+      "title": "Platform Technologies",
+      "instructorId": "20269001",
+      "instructorName": "Prof. Ricardo D. Santos",
+      "section": "BSIT 2-A",
+      "schedule": "Mon / Wed · 08:30–10:00",
+      "room": "Lab 304",
+      "units": 3
+    },
+    {
+      "id": "crs-it214",
+      "code": "IT214",
+      "title": "Database Management Systems",
+      "instructorId": "20269002",
+      "instructorName": "Prof. Clarissa V. Mendoza",
+      "section": "BSIT 2-A",
+      "schedule": "Tue / Thu · 10:30–12:00",
+      "room": "Lab 201",
+      "units": 3
+    },
+    {
+      "id": "crs-it215",
+      "code": "IT215",
+      "title": "Linux & Server Administration",
+      "instructorId": "20269001",
+      "instructorName": "Prof. Ricardo D. Santos",
+      "section": "BSIT 2-B",
+      "schedule": "Mon / Wed · 13:00–14:30",
+      "room": "NetLab 102",
+      "units": 3
+    },
+    {
+      "id": "crs-it216",
+      "code": "IT216",
+      "title": "Network Fundamentals & Security",
+      "instructorId": "20269002",
+      "instructorName": "Prof. Clarissa V. Mendoza",
+      "section": "BSIT 2-B",
+      "schedule": "Tue / Thu · 14:30–16:00",
+      "room": "NetLab 105",
+      "units": 3
+    }
+  ],
+  "attendance": [
+    {
+      "id": "att-1",
+      "studentId": "20261234",
+      "studentName": "Juan Carlos Reyes",
+      "yearSection": "BSIT 2-A",
+      "courseId": "crs-it213",
+      "courseCode": "IT213",
+      "date": "2026-12-28",
+      "timeLogged": "08:22:14",
+      "status": "present",
+      "source": "qr_president",
+      "recordedById": "20260001",
+      "recordedByName": "Elena M. Navarro",
+      "recordedByRole": "president",
+      "remarks": "Verified via student QR pass at Lab 304 entrance",
+      "verifiedByInstructor": false
+    },
+    {
+      "id": "att-2",
+      "studentId": "20261001",
+      "studentName": "Mara Isabel Villanueva",
+      "yearSection": "BSIT 2-A",
+      "courseId": "crs-it213",
+      "courseCode": "IT213",
+      "date": "2026-12-28",
+      "timeLogged": "08:25:48",
+      "status": "present",
+      "source": "qr_president",
+      "recordedById": "20260001",
+      "recordedByName": "Elena M. Navarro",
+      "recordedByRole": "president",
+      "remarks": "On time — QR scan confirmed",
+      "verifiedByInstructor": false
+    },
+    {
+      "id": "att-3",
+      "studentId": "20261002",
+      "studentName": "Kenji Rafael Torres",
+      "yearSection": "BSIT 2-A",
+      "courseId": "crs-it213",
+      "courseCode": "IT213",
+      "date": "2026-12-28",
+      "timeLogged": "08:41:09",
+      "status": "late",
+      "source": "qr_president",
+      "recordedById": "20260001",
+      "recordedByName": "Elena M. Navarro",
+      "recordedByRole": "president",
+      "remarks": "Arrived 11 minutes after roll call",
+      "verifiedByInstructor": false
+    },
+    {
+      "id": "att-4",
+      "studentId": "20261003",
+      "studentName": "Sofia Camille Bautista",
+      "yearSection": "BSIT 2-A",
+      "courseId": "crs-it213",
+      "courseCode": "IT213",
+      "date": "2026-12-28",
+      "timeLogged": "08:28:30",
+      "status": "present",
+      "source": "qr_president",
+      "recordedById": "20260001",
+      "recordedByName": "Elena M. Navarro",
+      "recordedByRole": "president",
+      "remarks": "QR pass scanned by department president",
+      "verifiedByInstructor": false
+    },
+    {
+      "id": "att-5",
+      "studentId": "20261234",
+      "studentName": "Juan Carlos Reyes",
+      "yearSection": "BSIT 2-A",
+      "courseId": "crs-it213",
+      "courseCode": "IT213",
+      "date": "2026-12-27",
+      "timeLogged": "08:30:00",
+      "status": "present",
+      "source": "manual_instructor",
+      "recordedById": "20269001",
+      "recordedByName": "Prof. Ricardo D. Santos",
+      "recordedByRole": "instructor",
+      "remarks": "Completed Dockerfile lab exercise",
+      "verifiedByInstructor": true,
+      "submissionBatchId": "sub-it213-1"
+    },
+    {
+      "id": "att-6",
+      "studentId": "20261001",
+      "studentName": "Mara Isabel Villanueva",
+      "yearSection": "BSIT 2-A",
+      "courseId": "crs-it213",
+      "courseCode": "IT213",
+      "date": "2026-12-27",
+      "timeLogged": "08:30:00",
+      "status": "present",
+      "source": "manual_instructor",
+      "recordedById": "20269001",
+      "recordedByName": "Prof. Ricardo D. Santos",
+      "recordedByRole": "instructor",
+      "remarks": "Submitted GitHub repo URL",
+      "verifiedByInstructor": true,
+      "submissionBatchId": "sub-it213-1"
+    },
+    {
+      "id": "att-7",
+      "studentId": "20261002",
+      "studentName": "Kenji Rafael Torres",
+      "yearSection": "BSIT 2-A",
+      "courseId": "crs-it213",
+      "courseCode": "IT213",
+      "date": "2026-12-27",
+      "timeLogged": "08:30:00",
+      "status": "present",
+      "source": "manual_instructor",
+      "recordedById": "20269001",
+      "recordedByName": "Prof. Ricardo D. Santos",
+      "recordedByRole": "instructor",
+      "remarks": "",
+      "verifiedByInstructor": true,
+      "submissionBatchId": "sub-it213-1"
+    },
+    {
+      "id": "att-8",
+      "studentId": "20261003",
+      "studentName": "Sofia Camille Bautista",
+      "yearSection": "BSIT 2-A",
+      "courseId": "crs-it213",
+      "courseCode": "IT213",
+      "date": "2026-12-27",
+      "timeLogged": "08:30:00",
+      "status": "excused",
+      "source": "manual_instructor",
+      "recordedById": "20269001",
+      "recordedByName": "Prof. Ricardo D. Santos",
+      "recordedByRole": "instructor",
+      "remarks": "Medical certificate submitted to office",
+      "verifiedByInstructor": true,
+      "submissionBatchId": "sub-it213-1"
+    },
+    {
+      "id": "att-9",
+      "studentId": "20261004",
+      "studentName": "Mark Anthony Dela Cruz",
+      "yearSection": "BSIT 2-A",
+      "courseId": "crs-it213",
+      "courseCode": "IT213",
+      "date": "2026-12-27",
+      "timeLogged": "08:30:00",
+      "status": "absent",
+      "source": "manual_instructor",
+      "recordedById": "20269001",
+      "recordedByName": "Prof. Ricardo D. Santos",
+      "recordedByRole": "instructor",
+      "remarks": "Unexcused absence; follow-up sent",
+      "verifiedByInstructor": true,
+      "submissionBatchId": "sub-it213-1"
+    },
+    {
+      "id": "att-10",
+      "studentId": "20261009",
+      "studentName": "Patricia Anne Castro",
+      "yearSection": "BSIT 2-A",
+      "courseId": "crs-it213",
+      "courseCode": "IT213",
+      "date": "2026-12-27",
+      "timeLogged": "08:30:00",
+      "status": "late",
+      "source": "manual_instructor",
+      "recordedById": "20269001",
+      "recordedByName": "Prof. Ricardo D. Santos",
+      "recordedByRole": "instructor",
+      "remarks": "Arrived 08:47 AM",
+      "verifiedByInstructor": true,
+      "submissionBatchId": "sub-it213-1"
+    },
+    {
+      "id": "att-11",
+      "studentId": "20261234",
+      "studentName": "Juan Carlos Reyes",
+      "yearSection": "BSIT 2-A",
+      "courseId": "crs-it214",
+      "courseCode": "IT214",
+      "date": "2026-12-26",
+      "timeLogged": "10:30:00",
+      "status": "present",
+      "source": "manual_instructor",
+      "recordedById": "20269002",
+      "recordedByName": "Prof. Clarissa V. Mendoza",
+      "recordedByRole": "instructor",
+      "remarks": "ERD normalization worksheet completed",
+      "verifiedByInstructor": true,
+      "submissionBatchId": "sub-it214-1"
+    },
+    {
+      "id": "att-12",
+      "studentId": "20261001",
+      "studentName": "Mara Isabel Villanueva",
+      "yearSection": "BSIT 2-A",
+      "courseId": "crs-it214",
+      "courseCode": "IT214",
+      "date": "2026-12-26",
+      "timeLogged": "10:30:00",
+      "status": "present",
+      "source": "manual_instructor",
+      "recordedById": "20269002",
+      "recordedByName": "Prof. Clarissa V. Mendoza",
+      "recordedByRole": "instructor",
+      "remarks": "",
+      "verifiedByInstructor": true,
+      "submissionBatchId": "sub-it214-1"
+    },
+    {
+      "id": "att-13",
+      "studentId": "20261005",
+      "studentName": "Alyssa Nicole Mercado",
+      "yearSection": "BSIT 2-B",
+      "courseId": "crs-it215",
+      "courseCode": "IT215",
+      "date": "2026-12-27",
+      "timeLogged": "13:02:11",
+      "status": "present",
+      "source": "qr_president",
+      "recordedById": "20260001",
+      "recordedByName": "Elena M. Navarro",
+      "recordedByRole": "president",
+      "remarks": "SSH configuration lab checked",
+      "verifiedByInstructor": true
+    },
+    {
+      "id": "att-14",
+      "studentId": "20261006",
+      "studentName": "Daniel Gabriel Lim",
+      "yearSection": "BSIT 2-B",
+      "courseId": "crs-it215",
+      "courseCode": "IT215",
+      "date": "2026-12-27",
+      "timeLogged": "13:04:55",
+      "status": "present",
+      "source": "qr_president",
+      "recordedById": "20260001",
+      "recordedByName": "Elena M. Navarro",
+      "recordedByRole": "president",
+      "remarks": "",
+      "verifiedByInstructor": true
+    }
+  ],
+  "submissions": [
+    {
+      "id": "sub-it213-1",
+      "courseId": "crs-it213",
+      "courseCode": "IT213",
+      "courseTitle": "Platform Technologies",
+      "section": "BSIT 2-A",
+      "date": "2026-12-27",
+      "topic": "Phase 3: Dockerfile Construction & Container Port Mapping",
+      "submittedById": "20269001",
+      "submittedByName": "Prof. Ricardo D. Santos",
+      "submittedAt": "2026-12-27T10:05:00Z",
+      "presentCount": 3,
+      "lateCount": 1,
+      "excusedCount": 1,
+      "absentCount": 1,
+      "totalStudents": 6,
+      "notes": "Official attendance sheet locked after Lab 304 check."
+    },
+    {
+      "id": "sub-it214-1",
+      "courseId": "crs-it214",
+      "courseCode": "IT214",
+      "courseTitle": "Database Management Systems",
+      "section": "BSIT 2-A",
+      "date": "2026-12-26",
+      "topic": "Relational Schema Design & Normalization (1NF–3NF)",
+      "submittedById": "20269002",
+      "submittedByName": "Prof. Clarissa V. Mendoza",
+      "submittedAt": "2026-12-26T12:10:00Z",
+      "presentCount": 2,
+      "lateCount": 0,
+      "excusedCount": 0,
+      "absentCount": 0,
+      "totalStudents": 2,
+      "notes": "Verified alongside student lab submissions."
+    }
+  ],
+  "qrSessions": [
+    {
+      "id": "qrs-1",
+      "courseId": "crs-it213",
+      "courseCode": "IT213",
+      "section": "BSIT 2-A",
+      "date": "2026-12-28",
+      "topic": "Phase 4: Remote Server Deployment & UFW Verification",
+      "sessionCode": "CL-IT213-2026",
+      "createdById": "20269001",
+      "createdByName": "Prof. Ricardo D. Santos",
+      "createdAt": "2026-12-28T13:40:53.559Z",
+      "expiresAt": "2026-12-28T18:00:53.559Z",
+      "active": true,
+      "attendeeIds": [
+        "20261234",
+        "20261001"
+      ]
+    }
+  ],
+  "books": [
+    {
+      "id": "bk-pt-1",
+      "title": "Docker Deep Dive: Containerization for Deployment",
+      "author": "Nigel Poulton",
+      "category": "platform-devops",
+      "edition": "4th Edition",
+      "year": 2025,
+      "isbn": "978-1-916585-00-4",
+      "pages": 392,
+      "callNumber": "QA76.76.C65 P68",
+      "availability": "Available",
+      "copiesTotal": 6,
+      "copiesBorrowed": 1,
+      "synopsis": "A comprehensive guide to building reproducible container images, writing clean Dockerfiles, mapping container ports, and running production workloads reliably on remote Linux servers.",
+      "chapters": [
+        "1. Containers from 30,000 Feet",
+        "2. Docker Architecture & Engine Setup",
+        "3. Writing Efficient Multi-Stage Dockerfiles",
+        "4. Container Networking, Ports & Firewalls",
+        "5. Persisting State with Volumes & Bind Mounts",
+        "6. Deploying & Inspecting Live Containers"
+      ],
+      "keyTakeaways": [
+        "Always minimize image layers and exclude node_modules via .dockerignore.",
+        "Bind explicit container ports (e.g., -p 8080:3000) and verify with docker ps.",
+        "Use docker logs and healthchecks for remote server diagnostics."
+      ],
+      "courseRelevance": "Primary reference for IT213 Phase 3 & Phase 4 (Docker & VPS)."
+    },
+    {
+      "id": "bk-pt-2",
+      "title": "Pro Git: Practical Version Control & Collaboration",
+      "author": "Scott Chacon & Ben Straub",
+      "category": "platform-devops",
+      "edition": "2nd Edition",
+      "year": 2024,
+      "isbn": "978-1-4842-0077-3",
+      "pages": 512,
+      "callNumber": "QA76.76.V47 C43",
+      "availability": "Digital Copy",
+      "copiesTotal": 10,
+      "copiesBorrowed": 1,
+      "synopsis": "Master Git fundamentals, branching strategies, remote repository synchronization on GitHub, and clean commit discipline for individual and team software deployments.",
+      "chapters": [
+        "1. Getting Started with Distributed Version Control",
+        "2. Git Basics: Init, Stage, Commit, and Status",
+        "3. Branching & Merging Workflows",
+        "4. Working with GitHub Remotes & Origin",
+        "5. Preparing Repositories with README.md"
+      ],
+      "keyTakeaways": [
+        "Write concise, meaningful commit messages describing why a change was made.",
+        "Never commit secrets, API keys, or private SSH keys to public repositories."
+      ],
+      "courseRelevance": "Primary reference for IT213 Phase 2 (GitHub Setup)."
+    },
+    {
+      "id": "bk-pt-3",
+      "title": "UNIX and Linux System Administration Handbook",
+      "author": "Evi Nemeth, Garth Snyder & Trent Hein",
+      "category": "platform-devops",
+      "edition": "5th Edition",
+      "year": 2024,
+      "isbn": "978-0-13-427755-4",
+      "pages": 1200,
+      "callNumber": "QA76.76.O63 N46",
+      "availability": "Reference Only",
+      "copiesTotal": 3,
+      "copiesBorrowed": 0,
+      "synopsis": "Authoritative manual on administering Linux servers, SSH key-based access, systemd services, package management, and UFW firewall rules on virtual private servers.",
+      "chapters": [
+        "1. Booting, Processes, and Service Control",
+        "2. SSH Hardening & Remote Access",
+        "3. Users, Groups, and File Permissions",
+        "4. Networking, Ports, and UFW Configuration"
+      ],
+      "keyTakeaways": [
+        "Always permit SSH (port 22) before activating UFW on a remote VPS.",
+        "Keep application runtime processes isolated with least-privilege users."
+      ],
+      "courseRelevance": "Supports IT213 Phase 4 & IT215 server labs."
+    },
+    {
+      "id": "bk-cs-1",
+      "title": "Introduction to Algorithms",
+      "author": "Thomas H. Cormen, Charles E. Leiserson et al.",
+      "category": "cs-algorithms",
+      "edition": "4th Edition",
+      "year": 2023,
+      "isbn": "978-0-262-04630-5",
+      "pages": 1312,
+      "callNumber": "QA76.6 .I5858",
+      "availability": "Available",
+      "copiesTotal": 5,
+      "copiesBorrowed": 0,
+      "synopsis": "The classic institutional textbook covering asymptotic analysis, sorting, graph algorithms, hash tables, and greedy strategies with rigorous proofs and pseudocode.",
+      "chapters": [
+        "1. The Role of Algorithms in Computing",
+        "2. Growth of Functions & Big-O Notation",
+        "3. Hash Tables & Direct Addressing",
+        "4. Elementary Graph Algorithms"
+      ],
+      "keyTakeaways": [
+        "Model attendance lookups and QR token validation using O(1) hash maps.",
+        "Analyze worst-case complexity before choosing search or sorting strategies."
+      ],
+      "courseRelevance": "Foundational computing reference for BSIT 2nd Year."
+    },
+    {
+      "id": "bk-cs-2",
+      "title": "Grokking Algorithms: An Illustrated Guide",
+      "author": "Aditya Bhargava",
+      "category": "cs-algorithms",
+      "edition": "2nd Edition",
+      "year": 2024,
+      "isbn": "978-1-63343-853-8",
+      "pages": 320,
+      "callNumber": "QA76.9.A43 B43",
+      "availability": "Digital Copy",
+      "copiesTotal": 8,
+      "copiesBorrowed": 0,
+      "synopsis": "Visual, approachable guide to binary search, recursion, breadth-first search, and dynamic programming designed for undergraduate learners.",
+      "chapters": [
+        "1. Binary Search & Selection Sort",
+        "2. Recursion & Call Stack Fundamentals",
+        "3. Quicksort & Divide-and-Conquer",
+        "4. Breadth-First Search & Dijkstra"
+      ],
+      "keyTakeaways": [
+        "Visual diagrams clarify pointer and state transitions in real software.",
+        "Choosing the right data structure often simplifies algorithm design."
+      ],
+      "courseRelevance": "Recommended study companion for data structures."
+    },
+    {
+      "id": "bk-cs-3",
+      "title": "Discrete Mathematics and Its Applications",
+      "author": "Kenneth H. Rosen",
+      "category": "cs-algorithms",
+      "edition": "8th Edition",
+      "year": 2023,
+      "isbn": "978-1-259-67651-2",
+      "pages": 1120,
+      "callNumber": "QA39.3 .R67",
+      "availability": "Available",
+      "copiesTotal": 4,
+      "copiesBorrowed": 0,
+      "synopsis": "Covers propositional logic, sets, relations, functions, combinatorics, and graph theory underpinning database queries and software verification.",
+      "chapters": [
+        "1. Logic and Proofs",
+        "2. Basic Structures: Sets, Functions & Sequences",
+        "3. Relations & Equivalence Classes",
+        "4. Graphs & Trees"
+      ],
+      "keyTakeaways": [
+        "Boolean logic translates directly into access-control and filter predicates.",
+        "Relational algebra provides the mathematical basis for SQL joins."
+      ],
+      "courseRelevance": "Core mathematical foundation for IT majors."
+    },
+    {
+      "id": "bk-db-1",
+      "title": "Database System Concepts",
+      "author": "Abraham Silberschatz, Henry F. Korth & S. Sudarshan",
+      "category": "database-systems",
+      "edition": "7th Edition",
+      "year": 2024,
+      "isbn": "978-0-07-802215-9",
+      "pages": 1376,
+      "callNumber": "QA76.9.D3 S563",
+      "availability": "Available",
+      "copiesTotal": 6,
+      "copiesBorrowed": 1,
+      "synopsis": "Thorough coverage of entity-relationship modeling, relational algebra, SQL constraints, indexing, normalization, and ACID transaction management.",
+      "chapters": [
+        "1. Introduction to Relational Databases",
+        "2. Entity-Relationship Data Modeling",
+        "3. Relational Schema Normalization (1NF–BCNF)",
+        "4. Transactions, Concurrency & Recovery"
+      ],
+      "keyTakeaways": [
+        "Normalize attendance records to prevent duplicated student metadata anomalies.",
+        "Enforce unique constraints on (studentId, courseId, date) pairs."
+      ],
+      "courseRelevance": "Primary textbook for IT214 Database Management Systems."
+    },
+    {
+      "id": "bk-db-2",
+      "title": "SQL Performance Explained",
+      "author": "Markus Winand",
+      "category": "database-systems",
+      "edition": "1st Edition (Rev.)",
+      "year": 2023,
+      "isbn": "978-3-9503078-2-5",
+      "pages": 204,
+      "callNumber": "QA76.73.S67 W56",
+      "availability": "Digital Copy",
+      "copiesTotal": 10,
+      "copiesBorrowed": 0,
+      "synopsis": "Practical handbook focused on B-tree indexing, composite key ordering, query execution plans, and high-speed reporting aggregations.",
+      "chapters": [
+        "1. Anatomy of an Index",
+        "2. The WHERE Clause & Composite Keys",
+        "3. Sorting, Grouping & Pagination",
+        "4. Avoiding Full Table Scans"
+      ],
+      "keyTakeaways": [
+        "Order composite index columns by equality filters before range filters.",
+        "Inspect execution plans whenever reporting queries exceed 100ms."
+      ],
+      "courseRelevance": "Advanced reference for IT214 query tuning labs."
+    },
+    {
+      "id": "bk-db-3",
+      "title": "Designing Data-Intensive Applications",
+      "author": "Martin Kleppmann",
+      "category": "database-systems",
+      "edition": "1st Edition",
+      "year": 2022,
+      "isbn": "978-1-449-37332-0",
+      "pages": 616,
+      "callNumber": "QA76.9.D32 K54",
+      "availability": "Reference Only",
+      "copiesTotal": 2,
+      "copiesBorrowed": 0,
+      "synopsis": "Examines reliability, scalability, maintainability, replication, partitioning, and consistency trade-offs across modern storage engines.",
+      "chapters": [
+        "1. Reliable, Scalable, and Maintainable Applications",
+        "2. Data Models & Query Languages",
+        "3. Storage Engines & Retrieval",
+        "4. Consistency & Consensus"
+      ],
+      "keyTakeaways": [
+        "Design systems to stay accurate under partial failures and restarts.",
+        "Distinguish audit logs (append-only) from mutable profile state."
+      ],
+      "courseRelevance": "Supplemental reading for system architecture capstone."
+    },
+    {
+      "id": "bk-ns-1",
+      "title": "Computer Networking: A Top-Down Approach",
+      "author": "James F. Kurose & Keith W. Ross",
+      "category": "networking-security",
+      "edition": "8th Edition",
+      "year": 2024,
+      "isbn": "978-0-13-668155-7",
+      "pages": 800,
+      "callNumber": "TK5105.875.I57 K88",
+      "availability": "Available",
+      "copiesTotal": 5,
+      "copiesBorrowed": 1,
+      "synopsis": "Introduces HTTP, DNS, TCP/UDP transport, IP addressing, routing protocols, and network security starting from everyday web applications down to the physical link.",
+      "chapters": [
+        "1. Computer Networks & the Internet",
+        "2. Application Layer: HTTP, REST & DNS",
+        "3. Transport Layer: TCP Handshakes & Ports",
+        "4. Network Layer: IPv4, Subnets & Routing"
+      ],
+      "keyTakeaways": [
+        "Map URLs, IP addresses, and TCP ports accurately during deployment testing.",
+        "Understand reverse proxies and HTTP status codes for API debugging."
+      ],
+      "courseRelevance": "Primary textbook for IT216 Network Fundamentals."
+    },
+    {
+      "id": "bk-ns-2",
+      "title": "Serious Cryptography: Practical Modern Security",
+      "author": "Jean-Philippe Aumasson",
+      "category": "networking-security",
+      "edition": "2nd Edition",
+      "year": 2024,
+      "isbn": "978-1-7185-0384-7",
+      "pages": 344,
+      "callNumber": "QA76.9.A25 A96",
+      "availability": "Digital Copy",
+      "copiesTotal": 6,
+      "copiesBorrowed": 0,
+      "synopsis": "Clear, modern treatment of symmetric encryption, cryptographic hashing, password storage, TLS certificates, and common implementation pitfalls.",
+      "chapters": [
+        "1. Randomness & Cryptographic Tokens",
+        "2. Password Hashing & Key Derivation",
+        "3. Authenticated Encryption & Signatures",
+        "4. TLS in Web Deployments"
+      ],
+      "keyTakeaways": [
+        "Use production-grade hashing (Argon2/bcrypt) for real user credentials.",
+        "Sign QR pass tokens to reduce simple manual forgery in live systems."
+      ],
+      "courseRelevance": "Supports IT216 & IT213 Video Guideline #8 (security)."
+    },
+    {
+      "id": "bk-ns-3",
+      "title": "Linux Firewalls & Network Access Control",
+      "author": "Michael Rash",
+      "category": "networking-security",
+      "edition": "2nd Edition",
+      "year": 2023,
+      "isbn": "978-1-59327-141-1",
+      "pages": 328,
+      "callNumber": "TK5105.59 .R37",
+      "availability": "Available",
+      "copiesTotal": 3,
+      "copiesBorrowed": 0,
+      "synopsis": "Practical guidance on configuring host firewalls, packet filtering, port exposure auditing, and intrusion prevention on Ubuntu/Debian servers.",
+      "chapters": [
+        "1. Default-Deny Firewall Philosophy",
+        "2. Allowing Only Required Service Ports",
+        "3. Rate Limiting SSH & HTTP Endpoints",
+        "4. Monitoring Access & Blocked Attempts"
+      ],
+      "keyTakeaways": [
+        "Expose only required public ports (e.g., 22, 80, 443, or lab port 8080).",
+        "Verify connectivity from an external client device after enabling UFW."
+      ],
+      "courseRelevance": "Directly aligns with IT213 Phase 4 & Phase 5."
+    },
+    {
+      "id": "bk-we-1",
+      "title": "Learning TypeScript: Enhance Web Development",
+      "author": "Josh Goldberg",
+      "category": "web-software",
+      "edition": "1st Edition",
+      "year": 2023,
+      "isbn": "978-1-098-11033-8",
+      "pages": 320,
+      "callNumber": "QA76.73.J39 G65",
+      "availability": "Available",
+      "copiesTotal": 7,
+      "copiesBorrowed": 1,
+      "synopsis": "Builds strong static-typing intuition across interfaces, discriminated unions, generics, and type-safe API contracts between React frontends and Node backends.",
+      "chapters": [
+        "1. From JavaScript to Type Safety",
+        "2. Interfaces, Unions & Literal Types",
+        "3. Generics & Reusable Utilities",
+        "4. Type-Safe Express & React Patterns"
+      ],
+      "keyTakeaways": [
+        "Share domain interfaces between frontend and backend to prevent mismatches.",
+        "Use strict unions for finite roles and attendance status values."
+      ],
+      "courseRelevance": "Applied directly inside the CampusLedger codebase."
+    },
+    {
+      "id": "bk-we-2",
+      "title": "Clean Architecture: Software Structure & Design",
+      "author": "Robert C. Martin",
+      "category": "web-software",
+      "edition": "1st Edition",
+      "year": 2022,
+      "isbn": "978-0-13-449416-6",
+      "pages": 432,
+      "callNumber": "QA76.758 .M37",
+      "availability": "Reference Only",
+      "copiesTotal": 3,
+      "copiesBorrowed": 0,
+      "synopsis": "Defines timeless architectural boundaries separating business rules from frameworks, user interfaces, and persistence layers.",
+      "chapters": [
+        "1. Design vs. Architecture",
+        "2. Dependency Inversion & Boundaries",
+        "3. Component Cohesion Principles",
+        "4. Decoupling Storage & Presentation"
+      ],
+      "keyTakeaways": [
+        "Organize components cleanly by role and workflow rather than monolith files.",
+        "Keep data-access modules replaceable when migrating storage engines."
+      ],
+      "courseRelevance": "Recommended for software engineering & capstone reviews."
+    },
+    {
+      "id": "bk-we-3",
+      "title": "Designing Web APIs: Building APIs Developers Love",
+      "author": "Brenda Jin, Saurabh Sahni & Amir Shevat",
+      "category": "web-software",
+      "edition": "1st Edition",
+      "year": 2023,
+      "isbn": "978-1-492-02692-1",
+      "pages": 256,
+      "callNumber": "TK5105.888 .J56",
+      "availability": "Digital Copy",
+      "copiesTotal": 9,
+      "copiesBorrowed": 0,
+      "synopsis": "Covers REST resource naming, HTTP status semantics, input validation, authentication headers, and clear error responses.",
+      "chapters": [
+        "1. Principles of Resource-Oriented APIs",
+        "2. Request Validation & Error Contracts",
+        "3. Authentication & Role Authorization",
+        "4. Versioning & Operational Documentation"
+      ],
+      "keyTakeaways": [
+        "Validate every ID, role, and attendance payload on the server side.",
+        "Return actionable error messages without leaking internal stack traces."
+      ],
+      "courseRelevance": "Guides full-stack Express API integration."
+    },
+    {
+      "id": "bk-rs-1",
+      "title": "Research Design: Qualitative, Quantitative & Mixed",
+      "author": "John W. Creswell & J. David Creswell",
+      "category": "research-gened",
+      "edition": "6th Edition",
+      "year": 2024,
+      "isbn": "978-1-0718-1794-0",
+      "pages": 320,
+      "callNumber": "H62 .C696",
+      "availability": "Available",
+      "copiesTotal": 5,
+      "copiesBorrowed": 0,
+      "synopsis": "Structured guide to framing problem statements, writing literature reviews, selecting research instruments, and validating software evaluation results.",
+      "chapters": [
+        "1. Selecting a Research Approach",
+        "2. Reviewing Literature & Citations",
+        "3. Purpose Statements & Research Questions",
+        "4. Evaluating System Usability & Outcomes"
+      ],
+      "keyTakeaways": [
+        "Ground system objectives in measurable institutional pain points.",
+        "Document evaluation rubrics transparently prior to user testing."
+      ],
+      "courseRelevance": "Supports IT research papers & PIT documentation."
+    },
+    {
+      "id": "bk-rs-2",
+      "title": "Ethics in Information Technology",
+      "author": "George W. Reynolds",
+      "category": "research-gened",
+      "edition": "6th Edition",
+      "year": 2023,
+      "isbn": "978-1-337-40587-4",
+      "pages": 528,
+      "callNumber": "QA76.9.M65 R49",
+      "availability": "Digital Copy",
+      "copiesTotal": 10,
+      "copiesBorrowed": 0,
+      "synopsis": "Examines student data privacy, responsible credential handling, intellectual property, and ethical governance of institutional records.",
+      "chapters": [
+        "1. Professional Responsibility in Computing",
+        "2. Privacy & Personal Record Protection",
+        "3. Credential Confidentiality & Access Control",
+        "4. Academic Integrity & Software Attribution"
+      ],
+      "keyTakeaways": [
+        "Protect sensitive student credentials and avoid exposing them in demos.",
+        "Maintain clear audit trails whenever attendance records are modified."
+      ],
+      "courseRelevance": "Aligns with academic governance & PIT Guideline #8."
+    },
+    {
+      "id": "bk-rs-3",
+      "title": "Technical Writing for Engineers & IT Professionals",
+      "author": "Gerald J. Alred, Charles T. Brusaw & Walter E. Oliu",
+      "category": "research-gened",
+      "edition": "12th Edition",
+      "year": 2024,
+      "isbn": "978-1-319-10715-0",
+      "pages": 640,
+      "callNumber": "T11 .A38",
+      "availability": "Available",
+      "copiesTotal": 4,
+      "copiesBorrowed": 0,
+      "synopsis": "Practical handbook for producing formal README files, deployment walkthroughs, technical manuals, and concise executive presentations.",
+      "chapters": [
+        "1. Structuring Technical READMEs & Setup Guides",
+        "2. Writing Clear Step-by-Step Procedures",
+        "3. Presenting Screenshots, Diagrams & Rubrics",
+        "4. Revising for Precision & Conciseness"
+      ],
+      "keyTakeaways": [
+        "Lead every deployment README with prerequisites, ports, and run commands.",
+        "Match tutorial narration directly to visible screen actions."
+      ],
+      "courseRelevance": "Supports IT213 video presentation & README deliverable."
+    }
+  ],
+  "announcements": [
+    {
+      "id": "ann-1",
+      "title": "IT213 PIT Recorded Tutorial Video Deadline",
+      "body": "Submit your shareable Google Drive link containing GitHub repository setup, Dockerfile build, remote VPS deployment, and live browser testing before December 29, 2026 at 12:00 NN. File format: IT213_PIT_Section_LastName_FirstName.",
+      "courseCode": "IT213",
+      "authorId": "20269001",
+      "authorName": "Prof. Ricardo D. Santos",
+      "authorRole": "instructor",
+      "category": "Submission",
+      "createdAt": "2026-12-28T07:45:00Z"
+    },
+    {
+      "id": "ann-2",
+      "title": "Department QR Attendance Roll Call Protocol",
+      "body": "Students must present their personal CampusLedger QR pass (2026-series ID) to the Department President upon entering Lab 304. Instructors verify scanned records and submit the finalized attendance ledger after each session.",
+      "courseCode": "ALL",
+      "authorId": "20260001",
+      "authorName": "Elena M. Navarro",
+      "authorRole": "president",
+      "category": "Notice",
+      "createdAt": "2026-12-27T16:20:00Z"
+    },
+    {
+      "id": "ann-3",
+      "title": "Recommended Readings Added to Platform & DevOps Shelf",
+      "body": "Review Docker Deep Dive (Ch. 3–4) and Pro Git (Ch. 2 & 4) inside the Books Library prior to recording your deployment walkthrough.",
+      "courseCode": "IT213",
+      "authorId": "20269001",
+      "authorName": "Prof. Ricardo D. Santos",
+      "authorRole": "instructor",
+      "category": "Reading",
+      "createdAt": "2026-12-26T11:00:00Z"
+    },
+    {
+      "id": "ann-4",
+      "title": "Credential Privacy Reminder for Video Recording",
+      "body": "Per IT213 Video Recording Guideline #8, keep passwords masked in the Admin Credential Directory and avoid displaying private SSH keys or API tokens on screen during your recorded demonstration.",
+      "courseCode": "IT213",
+      "authorId": "20260000",
+      "authorName": "Dr. Arturo B. Soriano",
+      "authorRole": "admin",
+      "category": "Notice",
+      "createdAt": "2026-12-27T09:15:00Z"
+    }
+  ],
+  "audit": [
+    {
+      "id": "aud-1fcc2696",
+      "timestamp": "2026-12-28T14:05:09.533Z",
+      "actorId": "20261234",
+      "actorName": "Juan Carlos Reyes",
+      "actorRole": "student",
+      "action": "USER_SIGN_IN",
+      "detail": "Signed in to student portal."
+    },
+    {
+      "id": "aud-d743cd8c",
+      "timestamp": "2026-12-28T14:04:57.615Z",
+      "actorId": "20269001",
+      "actorName": "Prof. Ricardo D. Santos",
+      "actorRole": "instructor",
+      "action": "USER_SIGN_IN",
+      "detail": "Signed in to instructor portal."
+    },
+    {
+      "id": "aud-938d6634",
+      "timestamp": "2026-12-28T14:04:47.660Z",
+      "actorId": "20260001",
+      "actorName": "Elena M. Navarro",
+      "actorRole": "president",
+      "action": "USER_SIGN_IN",
+      "detail": "Signed in to president portal."
+    },
+    {
+      "id": "aud-b389db91",
+      "timestamp": "2026-12-28T14:04:36.520Z",
+      "actorId": "20260000",
+      "actorName": "Dr. Arturo B. Soriano",
+      "actorRole": "admin",
+      "action": "USER_SIGN_IN",
+      "detail": "Signed in to admin portal."
+    },
+    {
+      "id": "aud-1",
+      "timestamp": "2026-12-28T08:22:14Z",
+      "actorId": "20260001",
+      "actorName": "Elena M. Navarro",
+      "actorRole": "president",
+      "action": "QR_SCAN_RECORDED",
+      "detail": "Detected student 20261234 (Juan Carlos Reyes) for IT213 as present."
+    },
+    {
+      "id": "aud-2",
+      "timestamp": "2026-12-27T10:05:00Z",
+      "actorId": "20269001",
+      "actorName": "Prof. Ricardo D. Santos",
+      "actorRole": "instructor",
+      "action": "ATTENDANCE_SUBMITTED",
+      "detail": "Submitted official IT213 BSIT 2-A ledger (6 students, 3 present)."
+    },
+    {
+      "id": "aud-3",
+      "timestamp": "2026-12-26T12:10:00Z",
+      "actorId": "20269002",
+      "actorName": "Prof. Clarissa V. Mendoza",
+      "actorRole": "instructor",
+      "action": "ATTENDANCE_SUBMITTED",
+      "detail": "Submitted official IT214 BSIT 2-A ledger (2 students, 2 present)."
+    }
+  ],
+  "sessions": {}
+}
